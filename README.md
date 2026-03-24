@@ -100,7 +100,7 @@ In short, on modern hardware with native low-precision support, QAT becomes less
 
     export NEMO_HOME=/root/work/nemo # where nemo models stored
     export NEMORUN_HOME=/root/work/run/faster-qat # run outputs
-    export openscience_ds=/root/work/run/qat_experiment/openscience_proc #preprocessed openscience dataset, piggyback trtmo qat runs
+    export openscience_ds=/root/work/run/trt_qat_experiment/openscience_proc #preprocessed openscience dataset, piggyback trtmo qat runs
     export gpu_type=b200 # we assume 8x
     export wandb_project=faster-qat
 
