@@ -63,7 +63,7 @@ In short, on modern hardware with native low-precision support, QAT becomes less
     ```bash
     export HOSTWD=~/work/dev/
     mkdir ${HOSTWD}/trtmo/ && cd $_
-    git clone https://github.com/NVIDIA/TensorRT-Model-Optimizer.git
+    git clone https://github.com/NVIDIA/TensorRT-Model-Optimizer.git && git checkout 615f3c01
     git clone https://github.com/NVIDIA-NeMo/NeMo.git && cd NeMo && git checkout 676ed1a
 
     docker run -d --gpus all -it --rm --network=host --ipc=host \
